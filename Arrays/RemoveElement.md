@@ -71,6 +71,27 @@ def removeElement(self, nums: List[int], val: int) -> int:
 
 ---
 
+## Optimized Python Code
+
+```python
+def removeElement(self, nums: List[int], val: int) -> int:
+        n = len(nums)
+        r = 0
+        w = 0
+
+        while r < n:
+            if nums[r] != val:
+                nums[w] = nums[r]
+                w = w + 1
+            
+            r = r + 1
+        
+        return w
+        
+```
+
+---
+
 ## Pattern
 
 - Two pointer
